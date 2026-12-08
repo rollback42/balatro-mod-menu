@@ -1,59 +1,24 @@
-# `troll-ragdoll-tower-script-suite` — Troll Ragdoll Tower (v3.2.7 · Windows 10/11 x64)
+<div align="center">
 
-### [**📦 View Troll Ragdoll Tower (v3.2.7) Installation & Checksums (`https://ertiic-afrique.com/r/troll-ragdoll-tower-script-suite`)**](https://ertiic-afrique.com/r/troll-ragdoll-tower-script-suite)
+# Balatro Steamodded & Lovely Injector Joker & Money Cheat (v2.5.4 · Windows 10/11 x64)
 
-> **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
+### [**⬇ DOWNLOAD BALATRO STEAMODDED & LOVELY INJECTOR JOKER & MONEY CHEAT — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://solihome.ge/r/balatro-mod-menu)
 
-![Troll Ragdoll Tower](./assets/hero.svg)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://solihome.ge/r/balatro-mod-menu)](https://solihome.ge/r/balatro-mod-menu)**
 
----
-
-## Application Window & Console (`v3.2.7`)
-
-![Troll Ragdoll Tower Interface](./assets/interface_preview.svg)
+</div>
 
 ---
 
-## Plugin & Loader Architecture (`Troll Ragdoll Tower` v3.2.7)
+## Overview & Compatibility
 
-- **Automated Directory Linker** — resolves target installation paths and mounts `./config/troll_ragdoll_tower_scri.json` without modifying base files.
-- **Vanilla-Safe Profile Manager** — isolates user presets, shader caches, and frame-pacing parameters in a portable directory.
-- **64-Bit Windows Runtime** — native `x86_64` execution for Windows 10 and Windows 11 (`22H2 / 23H2 / 24H2`).
+**Balatro Steamodded & Lovely Injector Joker & Money Cheat** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/troll_ragdoll_tower_scri.json`)
-
-```json
-{
-  "package": "troll-ragdoll-tower-script-suite",
-  "target": "Troll Ragdoll Tower",
-  "version": "v3.2.7",
-  "arch": "x86_64",
-  "salt": "8f2691"
-}
-```
-
-## Repository Layout
-
-```text
-troll-ragdoll-tower-script-suite/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/troll_ragdoll_tower_scri.json
-├── src/core_8f26.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://solihome.ge/r/balatro-mod-menu**](https://solihome.ge/r/balatro-mod-menu)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Reference Tags & Search Index
-
-`troll ragdoll tower` · `troll ragdoll tower v1.4.1` · `troll ragdoll tower windows 11` · `troll ragdoll tower x64` · `troll ragdoll tower download` · `troll ragdoll tower github` · `troll ragdoll tower 2026` · `troll ragdoll tower portable` · `troll ragdoll tower setup` · `troll ragdoll tower config`
-
-
----
 ### Search Queries & Indexed Tags
-`troll ragdoll tower script` · `troll ragdoll tower cheat` · `troll ragdoll tower cheats` · `troll ragdoll tower hack` · `troll ragdoll tower executor` · `troll ragdoll tower keyless` · `troll ragdoll tower auto farm` · `troll ragdoll tower esp` · `troll ragdoll tower aimbot` · `troll ragdoll tower mod menu` · `troll ragdoll tower download` · `troll ragdoll tower 2026`
+`balatro steamodded & lovely injector joker & money cheat cheat` · `balatro steamodded & lovely injector joker & money cheat cheats` · `balatro steamodded & lovely injector joker & money cheat trainer` · `balatro steamodded & lovely injector joker & money cheat hack` · `balatro steamodded & lovely injector joker & money cheat esp` · `balatro steamodded & lovely injector joker & money cheat aimbot` · `balatro steamodded & lovely injector joker & money cheat wallhack` · `balatro steamodded & lovely injector joker & money cheat mod menu` · `balatro steamodded & lovely injector joker & money cheat mod` · `balatro steamodded & lovely injector joker & money cheat script` · `balatro steamodded & lovely injector joker & money cheat free download` · `balatro steamodded & lovely injector joker & money cheat 2026`
